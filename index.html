@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Krishnaveni Deepak - AI/ML Engineer and Literature Enthusiast. Merging classic literary parchment with modern glowing terminal elements.">
+    <title>Krishnaveni Deepak | AI/ML Engineer & Literature Enthusiast</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Linked CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="intro-active">
+
+    <!-- Loading / Intro Screen -->
+    <div id="intro-overlay" class="intro-overlay">
+        <button id="skip-intro" class="skip-intro-btn" aria-label="Skip Intro">
+            <span class="terminal-prompt">$</span> skip_intro()
+        </button>
+        <div class="signature-container">
+            <div class="signature-text-wrapper">
+                <h1 class="animated-signature" id="signature-prose"></h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Parchment Container -->
+    <main class="parchment-container">
+        
+        <!-- Header / Navigation -->
+        <header class="main-header">
+            <div class="logo">
+                <span class="cursive-logo">Krishnaveni Deepak</span>
+            </div>
+            <nav class="main-nav" aria-label="Main Navigation">
+                <a href="#welcome" class="nav-link"><span class="nav-num">I.</span> Welcome</a>
+                <a href="#narrative" class="nav-link"><span class="nav-num">II.</span> Narrative</a>
+                <a href="#chronicles" class="nav-link"><span class="nav-num">III.</span> Chronicles</a>
+                <a href="#manuscripts" class="nav-link"><span class="nav-num">IV.</span> Manuscripts</a>
+                <a href="#responsibility" class="nav-link"><span class="nav-num">V.</span> Threads</a>
+            </nav>
+        </header>
+
+        <div class="chapters-viewport">
+
+            <!-- CHAPTER 1: THE WELCOME & IDENTITY -->
+            <section id="welcome" class="chapter-section floating-section" data-gravity-weight="0.8">
+            <div class="section-card">
+                <div class="card-inner">
+                    <div class="welcome-grid">
+                        
+                        <div class="profile-area">
+                            <div class="profile-image-container">
+                                <img src="profile.jpg" alt="Krishnaveni Deepak Portrait" class="profile-image">
+                                <!-- CV Object Detection Bounding Box Overlay -->
+                                <div class="cv-bounding-box" id="cv-bbox-portrait">
+                                    <div class="cv-corner top-left"></div>
+                                    <div class="cv-corner top-right"></div>
+                                    <div class="cv-corner bottom-left"></div>
+                                    <div class="cv-corner bottom-right"></div>
+                                    <div class="cv-label">
+                                        <span class="cv-tag">Human</span>
+                                        <span class="cv-conf">99.8%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="welcome-text-area">
+                    <div class="chapter-num">Chapter I</div>
+                    <h1 class="prose-title name-title">Krishnaveni Deepak</h1>
+                    
+                    <div class="terminal-subtitle">
+                        <span class="prompt-arrow">&gt;</span> <span id="typewriter-text" class="code-font"></span><span class="terminal-cursor">|</span>
+                    </div>
+                    
+                    <p class="prose-intro">
+                        AI and ML Enthusiast.
+                    </p>
+
+                            <!-- Recruiter Quick Action Buttons -->
+                            <div class="action-buttons">
+                                <a href="#" class="btn btn-primary btn-resume" id="resume-download">
+                                    <i class="fa-solid fa-file-pdf"></i> Download Resume (PDF)
+                                </a>
+                                <div class="social-row">
+                                    <a href="https://github.com/KrishnaveniDeepak" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-icon" title="GitHub" id="social-github">
+                                        <i class="fa-brands fa-github"></i>
+                                    </a>
+                                    <a href="https://www.linkedin.com/in/krishnaveni-deepak-081970306/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-icon" title="LinkedIn" id="social-linkedin">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="mailto:krishvenideepak@gmail.com" class="btn btn-secondary btn-icon" title="Email" id="social-email">
+                                        <i class="fa-regular fa-envelope"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Tech Stack Pills -->
+                            <div class="tech-stack-container">
+                                <h3 class="stack-title code-font">stack::core_pills</h3>
+                                <div class="tech-pills">
+                                    <span class="pill" data-stack="python">Python</span>
+                                    <span class="pill" data-stack="java">Java</span>
+                                    <span class="pill" data-stack="javascript">JavaScript</span>
+                                    <span class="pill" data-stack="pytorch">PyTorch</span>
+                                    <span class="pill" data-stack="tensorflow">TensorFlow</span>
+                                    <span class="pill" data-stack="keras">Keras</span>
+                                    <span class="pill" data-stack="unet">U-Net</span>
+                                    <span class="pill" data-stack="deep-learning">Deep Learning</span>
+                                    <span class="pill" data-stack="gis">GIS</span>
+                                    <span class="pill" data-stack="spring-boot">Spring Boot</span>
+                                    <span class="pill" data-stack="mysql">MySQL</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <div class="page-controls">
+                        <a href="#narrative" class="page-nav-btn next-btn">Chapter II: The Narrative <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHAPTER 2: THE NARRATIVE -->
+        <section id="narrative" class="chapter-section floating-section" data-gravity-weight="1.2">
+            <div class="section-card">
+                <div class="card-inner">
+                    <div class="chapter-num">Chapter II</div>
+                    <h2 class="prose-title">The Narrative</h2>
+                    
+                    <div class="narrative-content">
+                        <div class="prose-body">
+                            <p>
+                                I began my journey captivated by literature—obsessed with the way structure, syntax, and deliberate word choices could build entirely new realities. But then I stepped into the whirlwind of technology.
+                            </p>
+                            <p>
+                                I realized code is simply another form of prose, and neural networks are just complex human stories waiting to be deciphered. Now, I use data mathematics to reveal the hidden logic inside the chaos.
+                            </p>
+                            <p>
+                                Each algorithm is a stanza, and every validation loss curve is a turning point in a deeper plot. In the intersection of recurrent architectures and classical prose, I find a syntax that speaks both to the machine and to the human heart. To me, machine learning is not just about prediction; it is about reading the subtext of the universe.
+                            </p>
+                        </div>
+
+                        <!-- Shakespeare Quote -->
+                        <blockquote class="literary-quote">
+                            <p class="quote-text">“Though this be madness, yet there is method in 't.”</p>
+                            <cite class="quote-author">— William Shakespeare</cite>
+                        </blockquote>
+                    </div>
+                    
+                    <div class="page-controls">
+                        <a href="#welcome" class="page-nav-btn prev-btn"><i class="fa-solid fa-arrow-left"></i> Chapter I: Welcome</a>
+                        <a href="#chronicles" class="page-nav-btn next-btn">Chapter III: Chronicles <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHAPTER 3: THE CHRONICLES -->
+        <section id="chronicles" class="chapter-section floating-section" data-gravity-weight="0.95">
+            <div class="section-card">
+                <div class="card-inner">
+                    <div class="chapter-num">Chapter III</div>
+                    <h2 class="prose-title">The Chronicles</h2>
+                    <div class="timeline-wrapper">
+                        
+                        <!-- Timeline Entry -->
+                        <div class="timeline-item">
+                            <div class="timeline-marker">
+                                <div class="wax-seal-node"></div>
+                            </div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <div class="job-info">
+                                        <h3 class="role-title">Software Developer Intern</h3>
+                                        <span class="company-name">SAASVAAP INC.</span>
+                                    </div>
+                                    <div class="timeline-date code-font">Dec 2024 – Jan 2025</div>
+                                </div>
+                                
+                                <div class="timeline-tags">
+                                    <span class="timeline-tag">Java Spring Boot</span>
+                                    <span class="timeline-tag">MySQL</span>
+                                    <span class="timeline-tag">HTML</span>
+                                    <span class="timeline-tag">CSS</span>
+                                    <span class="timeline-tag">JavaScript</span>
+                                    <span class="timeline-tag">Thymeleaf</span>
+                                    <span class="timeline-tag">JDBC</span>
+                                </div>
+
+                                <ul class="bullet-list">
+                                    <li>Developed and deployed a full-stack Student Management System with user authentication, role-based access control, and complete CRUD functionality using Spring Boot and MySQL.</li>
+                                    <li>Designed and implemented RESTful APIs to handle core application logic, improving backend modularity and enabling seamless frontend integration.</li>
+                                    <li>Built responsive user interfaces using HTML, CSS, JavaScript, and Thymeleaf, ensuring cross-browser compatibility and an improved user experience.</li>
+                                    <li>Designed and managed relational database schemas using JDBC and MySQL, optimizing query performance for data-driven operations.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <div class="page-controls">
+                        <a href="#narrative" class="page-nav-btn prev-btn"><i class="fa-solid fa-arrow-left"></i> Chapter II: Narrative</a>
+                        <a href="#manuscripts" class="page-nav-btn next-btn">Chapter IV: Manuscripts <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHAPTER 4: THE MANUSCRIPTS -->
+        <section id="manuscripts" class="chapter-section floating-section" data-gravity-weight="1.0">
+            <div class="section-card">
+                <div class="card-inner">
+                    <div class="chapter-num">Chapter IV</div>
+                    <h2 class="prose-title">The Manuscripts</h2>
+                    <div class="projects-grid">
+                        
+                        <!-- Project 1 -->
+                        <article class="project-card floating-section" data-gravity-weight="1.15">
+                            <div class="card-inner">
+                                <div class="project-header">
+                                    <h3 class="project-title">Automated Detection and Compliance Assessment of Open-Pit Mining</h3>
+                                </div>
+                                <p class="project-description">
+                                    Collaboration with the Directorate of Mining and Geology, Government of Kerala. Implemented U-Net models for semantic segmentation of satellite imagery to detect open-pit mining regions, performing GIS overlay analysis against approved lease data to flag violations and automate report pipelines.
+                                </p>
+                                <div class="project-tech">
+                                    <span>Python</span>
+                                    <span>U-Net</span>
+                                    <span>Deep Learning</span>
+                                    <span>GIS</span>
+                                    <span>Satellite Imagery</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Project 2 -->
+                        <article class="project-card floating-section" data-gravity-weight="0.9">
+                            <div class="card-inner">
+                                <div class="project-header">
+                                    <h3 class="project-title">Plant Disease Detection Using Machine Learning</h3>
+                                </div>
+                                <p class="project-description">
+                                    Trained a CNN model for multi-class plant disease classification, achieving ~87% validation accuracy. Applied rotation, flipping, and normalization steps, building a real-time inference pipeline with probability confidence scores.
+                                </p>
+                                <div class="project-tech">
+                                    <span>Python</span>
+                                    <span>TensorFlow</span>
+                                    <span>Keras</span>
+                                    <span>CNN</span>
+                                    <span>Image Augmentation</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Project 3 -->
+                        <article class="project-card floating-section" data-gravity-weight="1.05">
+                            <div class="card-inner">
+                                <div class="project-header">
+                                    <h3 class="project-title">Campus Lost and Found System</h3>
+                                </div>
+                                <p class="project-description">
+                                    Developed a web application for students and staff to track lost items, engineering robust backend REST APIs and handling secure data storage via MySQL.
+                                </p>
+                                <div class="project-tech">
+                                    <span>Java Spring Boot</span>
+                                    <span>MySQL</span>
+                                    <span>REST API</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <div class="page-controls">
+                        <a href="#chronicles" class="page-nav-btn prev-btn"><i class="fa-solid fa-arrow-left"></i> Chapter III: Chronicles</a>
+                        <a href="#responsibility" class="page-nav-btn next-btn">Chapter V: Threads <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHAPTER 5: POSITIONS OF RESPONSIBILITY -->
+        <section id="responsibility" class="chapter-section floating-section" data-gravity-weight="1.1">
+            <div class="section-card">
+                <div class="card-inner">
+                    <div class="chapter-num">Chapter V</div>
+                    <h2 class="prose-title">Positions of Responsibility</h2>
+                    
+                    <p class="section-intro">
+                        Active community coordination, operations management, and leadership.
+                    </p>
+                    
+                    <div class="positions-list">
+                        <!-- Position 1 -->
+                        <div class="position-item">
+                            <h3 class="position-title">Operations Sub-Head</h3>
+                            <div class="position-meta">
+                                <span class="position-org">Computer Society of India (CSI), MBCET</span>
+                                <span class="position-date">Jan 2026 – Present</span>
+                            </div>
+                            <p class="position-description">
+                                Leading operations and coordinating technical events, workshops, and chapter activities.
+                            </p>
+                        </div>
+                        
+                        <!-- Position 2 -->
+                        <div class="position-item">
+                            <h3 class="position-title">Operations Officer</h3>
+                            <div class="position-meta">
+                                <span class="position-org">Catalyst IEDC, MBCET</span>
+                                <span class="position-date">Jan 2025 – Jan 2026</span>
+                            </div>
+                            <p class="position-description">
+                                Managed operational planning and execution of innovation and entrepreneurship events.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="page-controls">
+                        <a href="#manuscripts" class="page-nav-btn prev-btn"><i class="fa-solid fa-arrow-left"></i> Chapter IV: Manuscripts</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        </div> <!-- End of chapters-viewport -->
+
+        <!-- EPILOGUE (FOOTER) -->
+        <footer class="epilogue-footer">
+            <div class="wax-seal-footer">
+                <span class="cursive-seal">KD</span>
+            </div>
+            <div class="epilogue-command code-font" id="epilogue-command">
+                sys.exit("End of Manuscript. Let's write the next one together.");
+            </div>
+            <div class="copyright code-font">
+                © 2026 Krishnaveni Deepak. All rights reserved.
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Linked JS -->
+    <script src="script.js"></script>
+</body>
+</html>
